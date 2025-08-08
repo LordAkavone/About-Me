@@ -1,2 +1,2 @@
 # About-Me
-I am a coder of Python, Lua as well as a noobie of Html or smth.
+I am a Praetor of BlueLitStudios Star Wars Roblox game - Star Wars Coruscant. As part of Division Oversight, I investigate corruption matters as well as write new law suggestions for the senate to consider.
